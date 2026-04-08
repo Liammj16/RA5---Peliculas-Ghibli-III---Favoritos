@@ -1,0 +1,13 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+.card {
+    margin: 1em auto;
+    width: 18rem;
+}
+
+img {
+    width: 100%;
+}
